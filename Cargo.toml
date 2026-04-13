@@ -9,7 +9,7 @@ homepage = "https://github.com/ctz/hyper-rustls"
 repository = "https://github.com/ctz/hyper-rustls"
 
 [dependencies]
-http = "0.2"
+http = "1.4"
 hyper = { git = "https://github.com/TextsHQ/hyper", branch = "master", default-features = false, features = ["client"] }
 log = { version = "0.4.4", optional = true }
 rustls-native-certs = { version = "0.6", optional = true }
