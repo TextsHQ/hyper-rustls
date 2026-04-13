@@ -12,7 +12,7 @@ repository = "https://github.com/ctz/hyper-rustls"
 http = "0.2"
 hyper = { git = "https://github.com/TextsHQ/hyper", branch = "master", default-features = false, features = ["client"] }
 log = { version = "0.4.4", optional = true }
-rustls-native-certs = { version = "0.6", optional = true }
+rustls-native-certs = { version = "0.8", optional = true }
 rustls = { version = "0.20", default-features = false }
 tokio = "1.0"
 tokio-rustls = { version = "0.23", default-features = false }
